@@ -39,7 +39,7 @@ Install: install npm on your system.
 Run: `npx eslint .`
 
 # Quirks
-* `webui.user.bat` is never to be edited
+* `webui-user.bat` is never to be edited
 * `requirements_versions.txt` is for python 3.10.6
 * `requirements.txt` is for people running on colabs and whatnot using python 3.7
 
