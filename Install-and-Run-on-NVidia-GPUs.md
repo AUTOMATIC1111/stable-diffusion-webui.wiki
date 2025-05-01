@@ -1,6 +1,6 @@
 # Automatic Installation
 
-## [Nvidia Blackwell 50XX GPU instructions (Windows)](https://github.com/AUTOMATIC1111/stable-diffusion-webui/discussions/16818)
+## [Nvidia Blackwell 50XX GPU instructions](https://github.com/AUTOMATIC1111/stable-diffusion-webui/discussions/16818)
 
 ## Windows (method 1)
 > A very basic guide to get Stable Diffusion web UI up and running on Windows 10/11 NVIDIA GPU.
