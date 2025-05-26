@@ -5,7 +5,7 @@
 1. Download the `sd.webui.zip` from [here](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.0.0-pre), this package is from `v1.0.0-pre` we will update it to the latest webui version in step 3.
 2. Extract the zip file at your desired location.
 3. Double click the `update.bat` to update web UI to the latest version, wait till finish then close the window.
-- Optional (**Required for 50 Series GPUs**) use the `switch-branch-toole.bat` to switch to dev branch.
+- Optional (**Required for 50 Series GPUs**) use the `switch-branch-toole.bat` to switch to `dev` branch.
 4. Double click the `run.bat` to launch web UI, during the first launch it will download large amounts of files. After everything has been downloaded and installed correctly, you should see a message "`Running on local URL:  http://127.0.0.1:7860`", opening the link will present you with the web UI interface.
 > you should be able to start generating images
 
